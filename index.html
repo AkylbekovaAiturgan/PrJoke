@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joke Generation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <main class="card">
+    <h1 class="title">Joke Generation</h1>
+
+    <section class="panel">
+
+      <div class="topic-row">
+        <label for="topicSelect">Topic</label>
+        <select id="topicSelect">
+          <option value="Programming">Programming</option>
+          <option value="Pun">Puns</option>
+          <option value="Spooky">Spooky</option>
+          <option value="Christmas">Christmas</option>
+          <option value="Misc">Misc</option>
+        </select>
+      </div>
+
+      <div class="buttons">
+        <button class="btn btn-joke" id="jokeBtn">Joke</button>
+        <button class="btn btn-copy" id="copyBtn">Copy</button>
+      </div>
+
+      <div class="joke-box" id="jokeBox">Choose a topic and press Joke</div>
+
+      <div class="bottom-row">
+        <button class="btn-fav" id="favBtn">★ Add to favorites</button>
+        <span class="message" id="message"></span>
+      </div>
+    </section>
+  </main>
+
+  <section class="favorites">
+    <h2>Favorites (<span id="favCount">0</span>/5)</h2>
+    <ul id="favList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
